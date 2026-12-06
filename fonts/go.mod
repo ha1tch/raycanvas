@@ -2,7 +2,7 @@ module github.com/ha1tch/raycanvas/fonts
 
 go 1.25.0
 
-require github.com/ha1tch/raycanvas v0.0.0
+require github.com/ha1tch/raycanvas v0.3.1
 
 require (
 	github.com/ebitengine/purego v0.10.0 // indirect

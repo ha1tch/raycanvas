@@ -2,6 +2,10 @@ module github.com/ha1tch/raycanvas
 
 go 1.25.0
 
+retract {
+	v0.2.4
+}
+
 require (
 	github.com/fogleman/gg v1.3.0
 	github.com/gen2brain/raylib-go/raylib v0.60.0
